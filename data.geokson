@@ -1,0 +1,16 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "테스트 포인트 (서울시청)",
+        "description": "깃허브와 QGIS 연동 테스트용 데이터입니다."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [126.9784, 37.5665]
+      }
+    }
+  ]
+}
